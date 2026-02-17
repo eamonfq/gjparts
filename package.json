@@ -1,0 +1,15 @@
+{
+  "name": "gjparts-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GJ Parts and More, Inc. - Inventory Management System",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}

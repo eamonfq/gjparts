@@ -1,0 +1,11 @@
+{
+  "name": "gjparts-server",
+  "version": "1.0.0",
+  "description": "GJ Parts API Server",
+  "main": "index.js",
+  "dependencies": {
+    "sql.js": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
